@@ -3,7 +3,8 @@
 Listen to [SomaFM](https://somafm.com) internet radio without leaving your IDE.
 
 - Station list with live listener counts, search, and favorites
-- Now-playing track titles + 100-track history
+- Now-playing track titles + 100-track history, kept across restarts
+- Stream quality of your choice: MP3 256 kbps, AAC 128 kbps, or AAC 64 kbps (tool window ⋮ menu)
 - Status bar mini-controller
 - macOS media keys / Bluetooth headphone play-pause
 - Auto-reconnect on network drops
